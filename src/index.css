@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", serif;
+  --font-body: "Sora", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-bg-dark: #14121A;
+  --color-surface-dark: #1E1B26;
+  --color-accent-dark: #FF8A5B;
+  --color-text-dark: #F2EEE6;
+  --color-text-muted-dark: #A8A3B5;
+
+  --color-bg-light: #FAF6EF;
+  --color-surface-light: #FFFFFF;
+  --color-accent-light: #E8633A;
+  --color-text-light: #241F2E;
+  --color-text-muted-light: #6B6575;
+}
+
+html.dark {
+  --bg: var(--color-bg-dark);
+  --surface: var(--color-surface-dark);
+  --accent: var(--color-accent-dark);
+  --text: var(--color-text-dark);
+  --text-muted: var(--color-text-muted-dark);
+}
+
+html.light {
+  --bg: var(--color-bg-light);
+  --surface: var(--color-surface-light);
+  --accent: var(--color-accent-light);
+  --text: var(--color-text-light);
+  --text-muted: var(--color-text-muted-light);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  transition: background 0.3s ease, color 0.3s ease;
+  margin: 0;
+}
